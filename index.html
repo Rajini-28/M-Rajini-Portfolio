@@ -1,101 +1,425 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>M Rajini — Portfolio</title>
-  <meta name="description" content="M Rajini — Web Development Enthusiast | Portfolio" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>M. Rajini | 3D Developer Portfolio</title>
+  <meta name="description" content="M. Rajini - Python Enthusiast and Full Stack Web Development enthusiast. Explore my skills, projects and experience.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
+
+  <div class="background-glow"></div>
+  <canvas id="starfield"></canvas>
+
+  <!-- NAVIGATION -->
   <header class="site-header">
     <div class="container header-inner">
-      <div class="brand">
-        <h1 class="name">M Rajini</h1>
-        <p class="tag">Web Development Enthusiast | Student at Mother Theresa Institute of Engineering and Technology</p>
-      </div>
+
+      <a href="#home" class="brand">
+        <span class="brand-icon">R.</span>
+        <span>M. RAJINI</span>
+      </a>
+
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">
+        ☰
+      </button>
 
       <nav class="nav">
-        <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
         <ul id="navList" class="nav-list">
+          <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#achievements">Achievements</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+
     </div>
   </header>
 
-  <main class="container">
-    <section id="about" class="card">
-      <h2>About Me</h2>
-      <p>Hello! I'm <strong>M Rajini</strong>, currently pursuing my degree at Mother Theresa Institute of Engineering and Technology with a CGPA of 8.10. I’m passionate about Web Development and love creating creative and responsive web interfaces.</p>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero container">
+
+      <div class="hero-content">
+
+        <p class="hero-greeting">
+          ✨ HELLO, WELCOME TO MY WORLD
+        </p>
+
+        <h1>
+          Hi, I'm <span class="gradient-text">M. Rajini</span>
+        </h1>
+
+        <h2>
+          Python Enthusiast <br>
+          <span class="gradient-text">& Full Stack Web Development</span>
+        </h2>
+
+        <p class="hero-description">
+          Aspiring Software Developer passionate about Python and
+          Full Stack Web Development. I enjoy building practical
+          applications, solving problems and exploring new technologies.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/Rajini-28" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://linkedin.com/in/m-rajini-83bb66391" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+
+      </div>
+
+      <!-- CSS 3D VISUAL -->
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="floating-cube">
+          <div class="cube-face cube-front">PY</div>
+          <div class="cube-face cube-back">JS</div>
+          <div class="cube-face cube-right">HTML</div>
+          <div class="cube-face cube-left">CSS</div>
+          <div class="cube-face cube-top">DEV</div>
+          <div class="cube-face cube-bottom">3D</div>
+        </div>
+
+        <div class="floating-label label-one">Python</div>
+        <div class="floating-label label-two">Web Developer</div>
+        <div class="floating-label label-three">Creative Thinker</div>
+      </div>
+
+      <a href="#about" class="scroll-indicator">SCROLL TO EXPLORE ↓</a>
+
     </section>
 
-    <section id="education" class="card">
-      <h2>Education</h2>
-      <ul class="list">
-        <li><strong>B.Tech</strong> — Mother Theresa Institute of Engineering and Technology (2024 - 2028) • CGPA: 8.26</li>
-        <li><strong>Intermediate</strong> — Mother Theresa Junior College (2022 - 2024) • Percentage: 92%</li>
-        <li><strong>SSC</strong> — ZPHS (Girls) • Percentage: 88%</li>
-      </ul>
-    </section>
 
-    <section id="skills" class="card">
-      <h2>Skills</h2>
-      <div class="chips">
-        <span class="chip">C</span>
-        <span class="chip">Java</span>
-        <span class="chip">Python</span>
-        <span class="chip">HTML</span>
-        <span class="chip">CSS</span>
-        <span class="chip">JavaScript</span>
-        <span class="chip">GitHub</span>
-        <span class="chip">MATLAB</span>
-        <span class="chip">AutoCAD</span>
-        <span class="chip">Figma</span>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section container">
+
+      <div class="section-heading">
+        <p class="section-tag">GET TO KNOW ME</p>
+        <h2>About <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="about-card glass-card">
+
+        <div class="about-symbol">R.</div>
+
+        <div class="about-content">
+          <h3>Aspiring Software Developer</h3>
+
+          <p>
+            I'm M. Rajini, passionate about Python and Full Stack Web
+            Development. I enjoy creating practical web applications,
+            solving problems and exploring new technologies.
+          </p>
+
+          <p>
+            My technical interests include Python, Flask, HTML, CSS,
+            JavaScript and SQL. I'm currently focused on improving my
+            technical skills and developing innovative projects
+            through continuous learning.
+          </p>
+
+          <div class="about-highlight">
+            <span>8.9 CGPA</span>
+            <span>B.Tech – AI & DS</span>
+            <span>Web Development</span>
+          </div>
+        </div>
+
       </div>
     </section>
 
-    <section id="projects" class="card">
-      <h2>Projects</h2>
-      <ul class="projects">
-        <li>
-          <h3>Personal Portfolio Website</h3>
-          <p>Designed and developed my own online portfolio using HTML, CSS, and JavaScript.</p>
-        </li>
-        <li>
-          <h3>Simple Calculator</h3>
-          <p>Built a basic calculator using HTML, CSS, and JavaScript for performing arithmetic operations.</p>
-        </li>
-      </ul>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section container">
+
+      <div class="section-heading">
+        <p class="section-tag">MY ACADEMIC JOURNEY</p>
+        <h2>Education <span class="gradient-text">Journey</span></h2>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item glass-card">
+          <span class="timeline-year">2026 – Present</span>
+          <h3>Bachelor of Technology</h3>
+          <h4>Mother Theresa Institute of Engineering and Technology</h4>
+          <p>Artificial Intelligence and Data Science</p>
+          <span class="result">CGPA: 8.9</span>
+        </div>
+
+        <div class="timeline-item glass-card">
+          <span class="timeline-year">2022 – 2024</span>
+          <h3>Intermediate</h3>
+          <h4>Mother Theresa Junior College</h4>
+          <p>Mathematics, Physics and Chemistry (MPC)</p>
+        </div>
+
+        <div class="timeline-item glass-card">
+          <span class="timeline-year">2021 – 2022</span>
+          <h3>SSC</h3>
+          <h4>Z P Girls High School, Palamaner</h4>
+          <p>Secondary School Education</p>
+          <span class="result">Percentage: 88%</span>
+        </div>
+
+      </div>
     </section>
 
-    <section id="achievements" class="card">
-      <h2>Achievements</h2>
-      <ul class="list">
-        <li>🏆 1st Prize in Intellectual Property Rights competition</li>
-        <li>Participated in IP Awareness Training Program</li>
-      </ul>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+
+      <div class="section-heading">
+        <p class="section-tag">WHAT I WORK WITH</p>
+        <h2>Technical <span class="gradient-text">Skills</span></h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card glass-card">
+          <span class="skill-icon">⌘</span>
+          <h3>Programming</h3>
+          <div class="chips">
+            <span>Python</span>
+            <span>Java</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass-card">
+          <span class="skill-icon">◇</span>
+          <h3>Technologies</h3>
+          <div class="chips">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass-card">
+          <span class="skill-icon">⚙</span>
+          <h3>Frameworks</h3>
+          <div class="chips">
+            <span>Flask</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass-card">
+          <span class="skill-icon">▤</span>
+          <h3>Database</h3>
+          <div class="chips">
+            <span>SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass-card">
+          <span class="skill-icon">⌘</span>
+          <h3>Development Tools</h3>
+          <div class="chips">
+            <span>GitHub</span>
+            <span>VS Code</span>
+            <span>Eclipse</span>
+          </div>
+        </div>
+
+      </div>
     </section>
 
-    <section id="contact" class="card contact-card">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:rajiniraji85131@gmail.com">rajiniraji85131@gmail.com</a></p>
-      <p>GitHub: <a href="https://github.com/M%20Rajini" target="_blank" rel="noopener noreferrer">github.com/M Rajini</a></p>
-      <p>Phone: <a href="tel:+919618376346">+91 96183 76346</a></p>
+
+    <!-- INTERNSHIP -->
+    <section id="experience" class="section container">
+
+      <div class="section-heading">
+        <p class="section-tag">MY PRACTICAL LEARNING</p>
+        <h2>Internship <span class="gradient-text">Experience</span></h2>
+      </div>
+
+      <div class="experience-card glass-card">
+        <div class="experience-icon">✦</div>
+        <div>
+          <span class="timeline-year">Web Development</span>
+          <h3>Web Development Intern</h3>
+
+          <ul class="detail-list">
+            <li>Developed responsive web applications using HTML, CSS and JavaScript.</li>
+            <li>Assisted in frontend-backend integration.</li>
+            <li>Gained practical experience in real-world web development projects.</li>
+          </ul>
+        </div>
+      </div>
+
     </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+
+      <div class="section-heading">
+        <p class="section-tag">WHAT I'VE BUILT</p>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card glass-card">
+          <div class="project-visual placemate-visual">
+            <span>PM</span>
+            <div class="project-orbit"></div>
+          </div>
+
+          <div class="project-info">
+            <span class="project-number">01 / WEB APPLICATION</span>
+            <h3>PlaceMate</h3>
+            <h4>Placement Preparation Website</h4>
+
+            <p>
+              Developed a placement preparation website using Python,
+              Flask, SQLite, HTML, CSS and JavaScript.
+            </p>
+
+            <div class="chips">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>SQLite</span>
+              <span>JavaScript</span>
+            </div>
+
+            <a href="https://rajini.pythonanywhere.com/"
+               target="_blank" rel="noopener noreferrer"
+               class="project-link">
+              Visit Project ↗
+            </a>
+          </div>
+        </article>
+
+
+        <article class="project-card glass-card">
+          <div class="project-visual portfolio-visual">
+            <span>R.</span>
+            <div class="project-orbit"></div>
+          </div>
+
+          <div class="project-info">
+            <span class="project-number">02 / PERSONAL WEBSITE</span>
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+              Designed and developed a personal portfolio website
+              to showcase my profile, skills and projects.
+            </p>
+
+            <div class="chips">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <a href="https://rajini-28.github.io/M-Rajini-Portfolio/"
+               target="_blank" rel="noopener noreferrer"
+               class="project-link">
+              Visit Portfolio ↗
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section container">
+
+      <div class="section-heading">
+        <p class="section-tag">MILESTONES</p>
+        <h2>Achievements & <span class="gradient-text">Certifications</span></h2>
+      </div>
+
+      <div class="achievement-grid">
+
+        <div class="achievement-card glass-card">
+          <span class="achievement-icon">🏆</span>
+          <h3>1st Prize</h3>
+          <p>Intellectual Property Rights Poster Presentation</p>
+        </div>
+
+        <div class="achievement-card glass-card">
+          <span class="achievement-icon">📜</span>
+          <h3>Python Full Stack Developer</h3>
+          <p>EduSkills – 2026</p>
+        </div>
+
+        <div class="achievement-card glass-card">
+          <span class="achievement-icon">📜</span>
+          <h3>Industry 4.0 and Internet of Things</h3>
+          <p>NPTEL – 2026</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+
+      <div class="section-heading">
+        <p class="section-tag">LET'S CONNECT</p>
+        <h2>Get In <span class="gradient-text">Touch</span></h2>
+      </div>
+
+      <div class="contact-card glass-card">
+        <h3>Let's Connect and Create Something Great!</h3>
+
+        <p>
+          Interested in my work? Explore my projects or connect
+          with me through my professional profiles.
+        </p>
+
+        <div class="contact-buttons">
+          <a href="https://github.com/Rajini-28"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-primary">GitHub ↗</a>
+
+          <a href="https://linkedin.com/in/m-rajini-83bb66391"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-outline">LinkedIn ↗</a>
+        </div>
+      </div>
+
+    </section>
+
   </main>
 
+
+  <!-- FOOTER -->
   <footer class="site-footer">
-    <div class="container">
-      <p>© 2025 M Rajini | All Rights Reserved</p>
-    </div>
+    <p>Designed & Developed by <span class="gradient-text">M. Rajini</span></p>
+    <p>© <span id="currentYear">2026</span> All Rights Reserved.</p>
   </footer>
 
+
   <script src="script.js"></script>
+
 </body>
 </html>
