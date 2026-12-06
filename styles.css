@@ -951,3 +951,26 @@ button {
   }
 
 }
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  translate: 0 25px;
+  transition: opacity .7s ease, translate .7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Keep starfield behind website content */
+#starfield {
+  z-index: 0;
+}
+
+.site-header,
+main,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
